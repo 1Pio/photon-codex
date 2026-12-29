@@ -2186,6 +2186,7 @@ test("launch service contains no Photon secret and restarts only after failure",
   const plist = launchAgentPlist({
     ...process.env,
     PHOTON_CODEX_HOME: "/tmp/photon-codex-home",
+    PHOTON_CODEX_BIN: "/opt/codex/bin/codex",
     PHOTON_PROJECT_SECRET: "must-not-appear",
   });
 
